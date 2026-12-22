@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="ne">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas Surprise ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: sans-serif;
+  color: white;
+  background:
+    linear-gradient(rgba(35,0,10,.72),rgba(35,0,10,.82)),
+  url("4351.png") center/cover fixed;
+}
+
+main {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+}
+
+.page {
+  display: none;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  animation: appear 1s ease;
+}
+
+.page.active {
+  display: block;
+}
+
+.content {
+  padding: 28px 20px;
+  border: 1px solid #e9bd70;
+  border-radius: 22px;
+  background: rgba(60,0,20,.78);
+  box-shadow: 0 10px 40px #0008;
+}
+
+h1 {
+  color: #ffdc94;
+  font-size: 32px;
+}
+
+h2 {
+  color: #ffeac5;
+}
+
+p {
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+button {
+  padding: 14px 22px;
+  margin-top: 18px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(135deg,#e5ad54,#fff0b5);
+  color: #571020;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.photo1 {
+  width: 100%;
+  height: 270px;
+  border: 3px solid #e9bd70;
+  border-radius: 16px;
+  background: url("6421.jpg") center/cover;
+}
+
+
+.photo2 {
+  width: 100%;
+  height: 270px;
+  border: 3px solid #e9bd70;
+  border-radius: 16px;
+  background: url("4351.png") center/cover;
+}
+
+.photo3 {
+  width: 100%;
+  height: 270px;
+  border: 3px solid #e9bd70;
+  border-radius: 16px;
+  background: url("6919.jpg") center/cover;
+}
+
+.photo4 {
+  width: 100%;
+  height: 270px;
+  border: 3px solid #e9bd70;
+  border-radius: 16px;
+  background: url("6423.jpg") center/cover;
+}
+.gift {
+  font-size: 75px;
+  animation: bounce 1.5s infinite;
+}
+
+.snowflake {
+  position: fixed;
+  top: -20px;
+  color: white;
+  pointer-events: none;
+  animation: fall linear forwards;
+  z-index: 10;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(105vh);
+    opacity: .2;
+  }
+}
+
+@keyframes bounce {
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music" loop>
+  <source src="Sushant_KC_-_Bardali.mp3" type="audio/mpeg">
+</audio>
+
+<main>
+
+<section class="page active" id="page1">
+  <div class="content">
+    <p>✨ तिम्रो लागि एउटा सानो उपहार ✨</p>
+    <h1>मेरी प्यारी मान्छे ❤️</h1>
+    <h2>मेरी क्रिसमस 🎄</h2>
+    <p>तिम्रो लागि एउटा विशेष सरप्राइज छ...</p>
+    <button onclick="startSurprise()">सरप्राइज खोल ❤️</button>
+  </div>
+</section>
+
+<section class="page" id="page2">
+  <div class="content">
+    <h1>हाम्रा सुन्दर सम्झनाहरू 📸</h1>
+    <div class="photo1"></div>
+    <p>
+      तिमीसँग बिताएका साना-साना पलहरू पनि
+      मेरा लागि निकै सुन्दर सम्झना हुन्। ❤️
+    </p>
+    <button onclick="showPage('page3')">
+      अर्को पाना खोल 💌
+    </button>
+  </div>
+</section>
+
+<section class="page" id="page3">
+  <div class="content">
+    <h1>तिम्रो लागि मेरो सन्देश 💗</h1>
+    <div class="photo2"></div>
+    <p>
+      मेरी प्यारी मान्छे ❤️<br><br>
+
+      यो क्रिसमसले तिम्रो जीवनमा धेरै खुसी,
+      माया र सुन्दर पलहरू ल्याओस्।<br><br>
+
+      तिम्रो अनुहारमा सधैँ मुस्कान रहिरहोस्।
+      तिम्रा सबै सपना पूरा होऊन्।<br><br>
+
+      तिमी मेरो जीवनको एउटा विशेष हिस्सा हौ।
+      तिमीलाई पाएकोमा म आफूलाई भाग्यमानी ठान्छु। ❤️
+    </p>
+    <button onclick="showPage('page4')">
+      अन्तिम सरप्राइज 🎁
+    </button>
+  </div>
+</section>
+
+<section class="page" id="page4">
+  <div class="content">
+    <div class="gift">🎁❤️🎄</div>
+    <div class="photo3"></div>
+    <h1>मेरी प्यारी मान्छे!</h1>
+    <div class="photo4"></div>
+    <p>
+      क्रिसमसको धेरै धेरै शुभकामना! ❤️<br><br>
+
+      महँगो उपहारभन्दा तिम्रो खुसी
+      मेरो लागि धेरै अनमोल छ।<br><br>
+
+      सधैँ खुसी रहनू, मुस्कुराइरहनू।
+      तिम्रो हरेक दिन सुन्दर बनोस्।<br><br>
+
+      यो सानो सरप्राइज केवल तिम्रो लागि हो। ❤️
+    </p>
+    <p>धेरै माया सहित ❤️</p>
+    <button onclick="showPage('page1')">
+      फेरि सुरुदेखि हेर 🔄
+    </button>
+  </div>
+</section>
+
+</main>
+
+<script>
+function showPage(id) {
+  document.querySelectorAll(".page").forEach(page => {
+    page.classList.remove("active");
+  });
+
+  document.getElementById(id).classList.add("active");
+}
+
+function startSurprise() {
+  const music = document.getElementById("music");
+
+  music.play().catch(() => {
+    alert("Music बजाउन फेरि Start थिच्नुहोस्।");
+  });
+
+  showPage("page2");
+}
+
+function makeSnow() {
+  const snow = document.createElement("div");
+
+  snow.className = "snowflake";
+  snow.textContent = "❄";
+  snow.style.left = Math.random() * 100 + "vw";
+  snow.style.fontSize = (10 + Math.random() * 15) + "px";
+  snow.style.animationDuration = (4 + Math.random() * 5) + "s";
+
+  document.body.appendChild(snow);
+
+  setTimeout(() => snow.remove(), 9000);
+}
+
+setInterval(makeSnow, 250);
+</script>
+
+</body>
+</html>
